@@ -1,0 +1,7 @@
+langchain
+langgraph
+python-dotenv
+langchain-mcp-adapters
+gradio
+composio
+langchain-nvidia-ai-endpoints
